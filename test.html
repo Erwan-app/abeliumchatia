@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Test Chatbot</title>
+
+  <script type="module">
+    import ChatUI from "./src/ui/ui.js";
+
+    const ui = new ChatUI();
+    ui.mount();
+
+    ui.addMessage("bot", "Bonjour !");
+    ui.addMessage("user", "Salut 😄");
+  </script>
+</head>
+
+<body style="height: 200vh;">
+  <h1>Page de test</h1>
+  <p>Scrolle un peu pour voir si le chatbot reste en bas à droite.</p>
+</body>
+</html>
